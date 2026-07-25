@@ -1,0 +1,139 @@
+body{
+    background-color: white;
+    margin: 0;
+}
+.skills{
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: auto auto;
+    width: 50%;
+    margin: 100px auto;
+    align-items: center;
+    gap: 30px;
+    text-align: left;
+    font-weight: 300;
+}
+.cont{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:800px;
+}
+.skill>p,.skill>h3{
+    font-size: 1.35rem;
+    font-family: "Manrope", sans-serif;
+}
+
+.dhanos,
+.u1{
+    border-radius: 5px;
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    height: 85vh;
+    justify-content: center;
+    align-items: center;
+}
+hr{
+    border: none;
+    border-top: 6px dotted gray;
+    width: 6%;                 
+    margin: 100px auto;
+}
+.about h2{
+    color: #386891;
+}
+.link{
+    display: flex;
+    gap: 40px;
+    height: 50px;
+    margin-top: 100px;
+    align-items: center;
+    justify-content: center;
+}
+.second p, .container p{
+    font-family: "Inter", sans-serif;
+    font-size: 1.35rem;
+    text-align: center;
+    margin: 40px 350px;
+}
+
+.front{
+    background-color: antiquewhite;
+    position: relative;
+    height:95vh;
+}
+.pic{
+    border-radius: 50%;
+    height: 180px;
+    width: 180px;
+}
+
+.sun{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 500px;
+}
+
+.cloud1{
+    position: absolute;
+    top: 130px;
+    right: 300px;
+    width: 200px;
+}
+
+.cloud2{
+    position: absolute;
+    top: 130px;
+    right: 50px;
+    width: 200px;
+}
+
+h1{
+    font-size: 5.625rem;
+    font-family: "Cormorant Garamond", serif;
+    margin: 0;
+}
+
+h2{
+    
+    font-size: 2rem;
+    font-family: "Manrope", sans-serif; 
+    margin: 0;
+}
+.third>h2, .container>h2{
+    color: #386891;
+    text-align: center;
+    margin: 40px auto;
+}
+
+.container>h3{
+    color: #386891;
+    margin: 18 auto;
+    font-family: "Manrope", sans-serif;
+    font-size: 1.35rem;
+    text-align: center;
+}
+.button{
+    background-color: #386891;
+    cursor: pointer;
+    color: white;
+    border-radius: 8px;
+    font-family: "Manrope", sans-serif;
+    padding: 20 10 20 10;
+    font-size: 1.5rem;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 80vh;
+    align-items: center;
+}
